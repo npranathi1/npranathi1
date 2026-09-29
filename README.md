@@ -58,11 +58,10 @@ class Pranathi:
 
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-007396?style=for-the-badge&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![CNNs](https://img.shields.io/badge/CNNs-FF6F00?style=for-the-badge&logoColor=white)
 ![LSTMs](https://img.shields.io/badge/LSTMs-007396?style=for-the-badge&logoColor=white)
-![Transfer Learning](https://img.shields.io/badge/Transfer%20Learning-6B4FBB?style=for-the-badge&logoColor=white)
+
 
 **Explainable AI**
 
@@ -80,7 +79,7 @@ class Pranathi:
 
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![ViT](https://img.shields.io/badge/Vision%20Transformers-FF6F00?style=for-the-badge&logoColor=white)
-![DeepFace](https://img.shields.io/badge/DeepFace-181717?style=for-the-badge&logoColor=white)
+
 
 **Frameworks & Infra**
 
@@ -131,6 +130,6 @@ class Pranathi:
 
 *"I don't just build models that work — I build models that explain themselves."*
 
-**Open to internships & remote ML roles · Bengaluru, India 🇮🇳**
+**Open to internships and ML roles ·**
 
 </div>
