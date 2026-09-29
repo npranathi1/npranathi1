@@ -8,12 +8,11 @@
 
 ### AI & ML Engineer · NLP · Explainable AI · Computer Vision · Forecasting
 
-*3rd year CSE (AI & ML) · Global Academy of Technology, Bengaluru*
+*4th year CSE (AI & ML) · Global Academy of Technology, Bengaluru*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/pranathi-n-aiml)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:pranathi1ga23ci039@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/npranathi1)
-![Profile Views](https://komarev.com/ghpvc/?username=npranathi1&style=flat-square&color=1d9e75)
 
 </div>
 
@@ -25,7 +24,7 @@
 class Pranathi:
     name        = "Pranathi N"
     role        = ["AI & ML Engineer", "XAI Enthusiast"]
-    education   = "B.Tech CSE (AI & ML) @ GAT Bengaluru  |  CGPA: 8.7"
+    education   = "B.Tech CSE (AI & ML) @ GAT Bengaluru  |  CGPA: 8.72"
     goal        = "Internships / Remote ML Role — 2026"
 
     interests   = [
@@ -38,7 +37,7 @@ class Pranathi:
     currently   = {
         "building"  : "MoodScript — multimodal emotion AI with LIME explainability",
         "learning"  : "Agentic AI, XAI, Vision Transformers",
-        "internship": "AI Intern @ DecodeLabs — building weekly AI projects"
+        "training"  : "Python Full Stack @ TAP Academy — maintaining a daily learning streak",
     }
 
     achievement = "Research Poster Presentation — MIT Bengaluru, Turinger'24"
@@ -86,10 +85,13 @@ class Pranathi:
 **Frameworks & Infra**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -104,11 +106,6 @@ class Pranathi:
 | 📦 **Sales Forecasting** | End-to-end pipeline with RMSE-based auto model selection across ARIMA, Prophet, XGBoost, LSTM. Deployed via FastAPI | `ARIMA` `Prophet` `LSTM` `FastAPI` |
 
 ---
-## Current Internship Work
-
-| Internship | Focus | Repository |
-|-----------|-------|------------|
-| DecodeLabs AI Internship | Weekly AI projects starting with a rule-based chatbot using Python, dictionaries, input preprocessing, and control flow | [View Repo](https://github.com/npranathi1/DecodeLabs-AI-Internship) |
 
 ## Achievements
 
@@ -116,14 +113,24 @@ class Pranathi:
 
 💻 **IBM Z Datathon** Participant
 
+🛠 **Student Coordinator** — College Technical Club
+
+---
+
+## Certifications
+
 🔐 **Deloitte** — Cyber Security Job Simulation
 
-🛠 **Student Coordinator** 
+🌱 **Infosys Springboard** — ML & AI Certifications
+
+💻 **IBM** — Z Datathon Participation
+
+---
 
 <div align="center">
 
 *"I don't just build models that work — I build models that explain themselves."*
 
-**Open to internships & remote AI/ML roles · Bengaluru, India 🇮🇳**
+**Open to internships & remote ML roles · Bengaluru, India 🇮🇳**
 
 </div>
