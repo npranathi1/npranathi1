@@ -25,7 +25,7 @@ class Pranathi:
     name        = "Pranathi N"
     role        = ["AI & ML Engineer", "XAI Enthusiast"]
     education   = "B.Tech CSE (AI & ML) @ GAT Bengaluru  |  CGPA: 8.72"
-    goal        = "Internships / Remote ML Role — 2026"
+    goal        = "AI ML Internships / Remote ML Role"
 
     interests   = [
         "Explainable AI  — making black boxes transparent",
@@ -35,13 +35,13 @@ class Pranathi:
     ]
 
     currently   = {
-        "building"  : "MoodScript — multimodal emotion AI with LIME explainability",
+        "deployed"  : "MoodScript — multimodal emotion AI with LIME explainability",
         "learning"  : "Agentic AI, XAI, Vision Transformers",
         "training"  : "Python Full Stack @ TAP Academy — maintaining a daily learning streak",
     }
 
     achievement = "Research Poster Presentation — MIT Bengaluru, Turinger'24"
-    open_to     = ["internships", "remote ML roles", "research collaborations"]
+    open_to     = ["internships", "remote AIML roles", "research collaborations"]
     contact     = "pranathi1ga23ci039@gmail.com"
 ```
 
